@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111f31"><title>弯道脉冲 · Corner Pulse</title>  <script type="module" crossorigin src="./assets/race-AYTc_MLU.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BArJ1rwI.js">
+  <link rel="stylesheet" crossorigin href="./assets/race-DbAbFfYv.css">
+</head>
+<body>
+<main id="app" data-screen="menu">
+<div id="view" aria-label="三维赛车场"></div>
+<header id="mast"><strong><i></i> 弯道脉冲</strong><span> CORNER PULSE </span><button id="mute" aria-pressed="false">音效开</button></header>
+<section id="menu" aria-labelledby="hero-title">
+ <div class="intro"><p class="kicker">四境挑战 · 4WD</p><h1 id="hero-title">弯道脉冲</h1><p>入弯收油，漂移集气，出弯再冲。</p></div>
+ <div class="selects"><div><h2>选择赛道 <button type="button" id="change-set">经典赛道</button></h2><div id="track-list" class="list"></div></div><div><h2>四驱车库</h2><div id="car-list" class="list cars"></div></div></div>
+ <p id="car-detail" class="detail"></p>
+ <div class="starts"><button id="race" class="primary">开始比赛 · 3 圈</button><button id="trial">计时挑战 · 1 圈</button><a id="practice-entry" href="./practice.html">城市 / 高速驾驶练习</a></div>
+ <p class="hint">WASD / 方向键 · Shift 漂移 · 空格氮气 · R 复位 <span id="pwa"></span></p>
+</section>
+<section id="hud" aria-label="比赛信息" hidden>
+ <div class="top-hud"><div><small id="track-name"></small><b id="lap"></b><small id="checkpoint"></small></div><div id="race-nav"><button id="reset">复位 +2 秒</button><button id="pause">暂停</button></div></div>
+ <canvas id="map" height="144" width="144" aria-label="赛道小地图"></canvas>
+ <div id="drive-note" role="status"></div>
+ <div id="race-clock" aria-label="比赛用时"><strong id="chronometer"></strong><span id="drive-event"></span></div>
+ <svg id="boost-lines" aria-hidden="true" viewBox="0 0 960 440" preserveAspectRatio="none"><defs><linearGradient id="streak"><stop stop-color="#67e9fa" stop-opacity=".92"/><stop offset="1" stop-color="#83c9ff" stop-opacity="0"/></linearGradient></defs><g stroke="url(#streak)" fill="none" stroke-linecap="round"><path d="M-22 306L230 191M-33 434L244 260M-14 134L201 172M1015 322L742 221M997 422L777 277M944 91L789 161" stroke-width="2"/><path d="M0 343L191 267M5 101L131 133M997 273L844 236M985 371L805 268" stroke-width=".75"/></g></svg>
+ <div class="meters"><b id="speed">0</b><small>KM/H</small><div class="nitro"><span id="nitro-name">氮气</span><progress id="charge" max="100" value="0"></progress></div><small id="clock"></small></div>
+ <div id="touch" aria-label="触屏操控">
+  <div><button data-key="left" aria-label="向左">◀</button><button data-key="right" aria-label="向右">▶</button></div>
+  <div><button data-key="drift">漂移</button><button data-key="boost">氮气</button><button data-key="brake">刹车</button><button data-key="gas">油门</button></div>
+ </div>
+</section>
+<div id="dialog" hidden><div class="sheet"><p class="kicker">CORNER PULSE</p><h2 id="dialog-title"></h2><p id="summary"></p><div class="starts"><button id="resume" class="primary">继续</button><button id="retry">重跑</button><button id="exit">回车库</button></div></div></div>
+<div id="unsupported" class="sheet" hidden><h2>此浏览器没有可用的 WebGL 2</h2><p>试试启用硬件加速或用更新的浏览器打开。游戏不需要登录或安装插件。</p></div>
+</main></body></html>
